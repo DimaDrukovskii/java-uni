@@ -25,16 +25,16 @@
 
 ## Вариант 18: «Городская парковка» (SmartParkingPackage)
 
-Отдельный проект в `src/parking/` — парсинг потока записей шлагбаума,
+Отдельный проект в `src/task9/` — парсинг потока записей шлагбаума,
 справочник автовладельцев на `Map`, история на `List`, статистика по маркам.
 
 **Статус:** заготовка. Структура, контракты и документация готовы,
 логика помечена `TODO` — тела методов ещё не написаны.
 
-- Документация: [`docs/parking/README.md`](docs/parking/README.md)
-- Задание и разбор требований: [`docs/parking/00-overview.md`](docs/parking/00-overview.md)
-- Карта файлов: [`docs/parking/02-file-map.md`](docs/parking/02-file-map.md)
-- Как писать по шагам: [`docs/parking/03-how-to-implement.md`](docs/parking/03-how-to-implement.md)
+- Документация: [`docs/task9/README.md`](docs/task9/README.md)
+- Задание и разбор требований: [`docs/task9/00-overview.md`](docs/task9/00-overview.md)
+- Карта файлов: [`docs/task9/02-file-map.md`](docs/task9/02-file-map.md)
+- Как писать по шагам: [`docs/task9/03-how-to-implement.md`](docs/task9/03-how-to-implement.md)
 
 ## Структура
 
@@ -62,7 +62,7 @@ src/
 │   ├── Order.java, OperationResult.java   record'ы
 │   ├── OrderAnalyzer.java                доменный слой
 │   └── OrderUI.java                       меню
-└── parking/          вариант 18: модель, валидация, парсер, хранилище, сервисы, UI
+└── task9/          вариант 18: модель, валидация, парсер, хранилище, сервисы, UI
 ```
 
 ## Как запустить
@@ -82,21 +82,21 @@ javac -d out $(find src -name "*.java")
 java -cp out task6.Main
 
 # вариант 18: меню и отдельно самопроверки
-java -cp out parking.Main
-java -cp out parking.Main --test
+java -cp out task9.Main
+java -cp out task9.Main --test
 ```
 
 Задания `task5`–`task8` работают как консольные меню с вводом с клавиатуры.
 `task6` дополнительно прогоняет 16 самописных проверок при старте (и по пункту 5 меню).
-`parking` — заготовка: пункты меню, доходящие до `TODO`, падают с
+`task9` — заготовка: пункты меню, доходящие до `TODO`, падают с
 `UnsupportedOperationException`, пока логика не написана.
 
 ## Ограничения прототипа
 
 - только консольный интерфейс, без GUI, сети и базы данных;
 - нет сборщика (Maven/Gradle) — компиляция через IDE или `javac`;
-- тесты есть только в `task6` и `parking` — это собственные харнессы, а не JUnit;
-- в `parking` логика помечена `TODO`: готовы структура, контракты и документация,
+- тесты есть только в `task6` и `task9` — это собственные харнессы, а не JUnit;
+- в `task9` логика помечена `TODO`: готовы структура, контракты и документация,
   но не тела методов;
 - местами фиксированный массив вместо коллекций и `instanceof` вместо полиморфизма;
 - в `task1`–`task2` нет защиты от неверного ввода (нечисловой ввод уронит программу);

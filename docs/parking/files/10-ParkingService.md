@@ -88,7 +88,7 @@ Summary s = service.processStream(SampleStream.RAW_STREAM).value();
 s.accepted()            // 13
 s.rejected()            // 7
 service.history().size()// 13
-service.isInside(new PermitId("PARK-703"))   // true
+service.isInside(new PermitId("PARK-702"))   // true
 service.isInside(new PermitId("PARK-701"))   // false
 ```
 

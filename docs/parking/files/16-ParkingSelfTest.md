@@ -47,7 +47,7 @@ public static void runAll() {
 | 15 | `testStatisticsBrandsSorted` | 4 марки в порядке `Kia Rio, Lada Vesta, Renault Logan, Toyota Corolla` |
 | 16 | `testStatisticsHasNoDuplicates` | `Kia Rio` встречается один раз |
 | 17 | `testRerunIsIdempotent` | второй прогон не меняет историю |
-| 18 | `testInsideStateAfterStream` | `PARK-703` внутри, `PARK-701` нет |
+| 18 | `testInsideStateAfterStream` | `PARK-702` внутри, `PARK-701` и `PARK-703` нет |
 
 ## Как писать тело теста
 

@@ -115,7 +115,7 @@ Toyota Corolla
 - [ ] AC6. `"PARK"` как действие → отказ; `entry`, ` ENTRY `, `exit` → успех.
 - [ ] AC7. `uniqueEntryBrands` даёт ровно 4 марки в алфавитном порядке, без дублей.
 - [ ] AC8. Повторный `processStream` не удваивает историю.
-- [ ] AC9. После прогона `isInside(PARK-703)` = `true`, `isInside(PARK-701)` = `false`.
+- [ ] AC9. После прогона `isInside(PARK-702)` = `true`, `isInside(PARK-701)` = `false`.
 - [ ] AC10. `java -cp out parking.Main --test` печатает `упало 0`.
 
 ## 7. Что спросят на защите

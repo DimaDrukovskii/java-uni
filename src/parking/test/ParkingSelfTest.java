@@ -178,7 +178,7 @@ public final class ParkingSelfTest {
         throw new UnsupportedOperationException("TODO: testRerunIsIdempotent");
     }
 
-    // 18. После потока: PARK-703 внутри, PARK-701 уже выехала
+    // 18. После потока: PARK-702 внутри; PARK-701 и PARK-703 уже выехали
     private static void testInsideStateAfterStream() {
         // TODO
         throw new UnsupportedOperationException("TODO: testInsideStateAfterStream");

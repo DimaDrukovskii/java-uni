@@ -35,6 +35,8 @@
 - Задание и разбор требований: [`docs/task9/00-overview.md`](docs/task9/00-overview.md)
 - Карта файлов: [`docs/task9/02-file-map.md`](docs/task9/02-file-map.md)
 - Как писать по шагам: [`docs/task9/03-how-to-implement.md`](docs/task9/03-how-to-implement.md)
+- **Теория по темам** (регулярки, коллекции, `record`, дженерики, `java.time`): [`docs/task9/04-theory.md`](docs/task9/04-theory.md)
+- **Как связаны файлы** (граф зависимостей, трассировка меню): [`docs/task9/05-file-connections.md`](docs/task9/05-file-connections.md)
 
 ## Структура
 
